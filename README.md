@@ -6,7 +6,7 @@ Built with plain HTML, CSS and JavaScript in a single file. Hand tracking uses [
 
 ## Live demo
 
-Open it online (no install): **https://anushkadas-coder.github.io/fogMirror/**
+Open it online (no install): **https://nushsys.github.io/fogMirror/**
 
 Works on desktop and mobile. On a phone, just open the link, allow the camera, and draw on the glass with your finger. Tap **✋ hand tracking** to draw in the air instead.
 
